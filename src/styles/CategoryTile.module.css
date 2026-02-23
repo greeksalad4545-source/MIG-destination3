@@ -1,0 +1,41 @@
+.tileContainer {
+  padding: 8px;
+}
+
+.tileClip {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.squareBox {
+  aspect-ratio: 1 / 1;
+  width: 100vh;
+  height: 100vh;
+}
+
+.tileImage {
+  background-size: cover;
+  background-position: center;
+}
+
+.gradientOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(var(--color1) 20%, var(--color2) 70%);
+}
+
+.textWrapper {
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.categoryText {
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+}
